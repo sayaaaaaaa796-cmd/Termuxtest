@@ -1,0 +1,11 @@
+# Library utama bot
+python-telegram-bot==20.8
+
+# Library untuk membaca file .env
+python-dotenv
+
+# Library untuk mengolah nomor telepon internasional
+phonenumbers
+
+# Library untuk membuat teks artistik di terminal (Opsional, untuk banner)
+pyfiglet
